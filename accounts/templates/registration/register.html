@@ -1,0 +1,12 @@
+{% extends "blogs/base.html" %}
+
+{% block content %}
+<h2>Register</h2>
+
+<formmethod="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+<buttontype="submit">Register</button>
+</form>
+
+{% endblock %}
